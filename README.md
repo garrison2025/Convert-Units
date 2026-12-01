@@ -12,6 +12,10 @@ Build output normalizes LF line endings, with repository text conventions in `.g
 
 Validation and deployment evidence for this change are recorded in `UI-RELEASE-EVIDENCE.md`. A successful local build or branch review does not establish production publication, Google indexing or income.
 
+## V52 search and GEO evidence hardening (2026-12-01)
+
+Preserve the existing 156 canonical URLs; explicitly document permitted search/retrieval agents without changing prior training policy. Direct source-linked numerical calculation substitutions on 92 existing numeric pages, visible primary citations in 38 directional and 92 numeric WebPage graphs, publisher identity, enriched registry-driven llms.txt, and corrected exact/approximate measurement methodology. The existing live SEO audit probes eight crawler UA tokens and checks mirror protection on two routes. These probes do not impersonate verified provider IPs or prove rankings. See `research/V52-SEO-GEO-RELEASE-HARDENING.md`.
+
 ## V51 homepage search accessibility (2026-11-04)
 
 Remove unsupported `aria-expanded` and unnecessary popup-control semantics from the native `type=search` homepage finder. Search suggestions remain ordinary keyboard-focusable links, not an ARIA combobox/listbox. Add a polite status line announcing result counts; retain input label, ArrowDown navigation, Escape/focus return, and form fallback. Regression tests include static HTML semantics and browser focus interaction; no design changes, JS dependency, API or new SEO URLs.
