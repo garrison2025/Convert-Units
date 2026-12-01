@@ -19,6 +19,8 @@ import {keywordExampleHtml} from '../src/keyword-gap-coverage.mjs';
 import {extendedUnitHtml} from '../src/category-extended-units.mjs';
 import {categoryDecisionHtml} from '../src/category-seo.mjs';
 import {llmsDirectory} from '../src/llms-directory.mjs';
+import {numericSourceProofHtml} from '../src/numeric-source-proof.mjs';
+import {geoVerificationFacts} from '../src/geo-verification.mjs';
 import {numericInsight} from '../src/numeric-insight.mjs';
 import {sourceRoundingScenarioHtml} from '../src/numeric-value-utility.mjs';
 import {relatedNumericAnswers,relatedNumericAnswersHtml} from '../src/seo-related-values.mjs';
@@ -82,6 +84,9 @@ function checkMarkup(route,expectedApp=false){
     errors.push(route+': WebPage schema title/description does not match visible meta data');
    if(page['@id']!==new URL(route,info.site).href+'#webpage'||page.isPartOf?.['@id']!==info.site+'/#website'||page.inLanguage!=='en')
     errors.push(route+': WebPage stable identity, site membership or English-language reference missing');
+   if(page.publisher?.['@id']!==info.site+'/#organization')errors.push(route+': missing publisher entity');
+   const citedPair=pairList.find(p=>p.url===route)||pairList.find(p=>p.slug===seeds.find(s=>s.url===route)?.slug);
+   if(citedPair){const source=geoVerificationFacts(citedPair).sourceUrl;if(!page.citation?.includes(source)||!html.includes('href="'+source+'"'))errors.push(route+': citation schema must match visible primary reference');}
    if(expectedApp&&page.mainEntity?.['@id']!==new URL(route,info.site).href+'#application')
     errors.push(route+': calculator page does not connect to its application entity');
   }
@@ -332,6 +337,8 @@ for(const seed of seeds){
  if(h1!==numericHeading(seed,pair))errors.push(seed.url+': H1 does not name actual measurement and units');
  const desc=meta(html,'description');
  if(desc!==numericDescription(seed,pair))errors.push(seed.url+': descriptive snippet is inconsistent with the numeric answer');
+ const proof=numericSourceProofHtml(seed,pair);
+ if(!html.includes(proof))errors.push(seed.url+': value-specific arithmetic trace and primary reference missing');
  const sourceRounding=sourceRoundingScenarioHtml(seed,pair);
  if(!html.includes(sourceRounding))errors.push(seed.url+': missing numerical source rounding utility');
  if(!html.includes('data-round-controls hidden')||!html.includes('data-source-comparison aria-live="polite"'))
