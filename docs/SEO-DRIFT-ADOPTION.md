@@ -1,0 +1,3 @@
+# Shared static SEO Drift adoption — 2026-12-13
+
+Reuse the existing production rehearsal's 156-route static inventory, link graph and sitemap. The existing CI compares a reviewed accepted baseline at tests/seo-baseline.static.json using the unchanged Starter comparator at 6c2417bf5dc6facda0741da51ed9e6a694008887. Current evidence is retained in qa-seo-drift outside dist, before preview rebuild, and is never a public deployment asset. No extra build, fetch, schedule, gate, numeric URL approval, calculation or SEO policy change. The live audit samples only some pages and is not used to claim a full-site live baseline. Existing CI is push/PR triggered. No actual baseline created automatically.

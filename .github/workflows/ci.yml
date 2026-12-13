@@ -55,6 +55,22 @@ jobs:
       - name: Confirm full 156-URL owner-approved launch and real-domain canonical
         run: |
           node --input-type=module -e 'import fs from "node:fs";const b=JSON.parse(fs.readFileSync("dist/build-info.json"));if(b.mode!=="production"||b.site!=="https://convertunits.cc"||b.indexablePages!==156||b.numericIndexablePages!==92||b.numericPublishedUrls.length!==92||b.numericIndexMode!=="all")throw Error("Owner-approved full release must include 156 real pages and all 92 numeric pages");const xml=fs.readFileSync("dist/sitemap.xml","utf8");const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);if(urls.length!==156||new Set(urls).size!==156||urls.some(x=>!x.startsWith("https://convertunits.cc/")))throw Error("Official sitemap incomplete or wrong origin");for(const route of ["/","/convert/lbs-to-kg/","/convert/lbs-to-kg/149/","/convert/kg-to-lbs/240/","/methodology/"]){const h=fs.readFileSync("dist"+route+"index.html","utf8");if(!h.includes("index,follow")||h.includes("noindex,follow")||!h.includes("rel=\"canonical\" href=\"https://convertunits.cc"+route+"\""))throw Error("Missing production index and canonical: "+route)}const notFound=fs.readFileSync("dist/404/index.html","utf8");if(!notFound.includes("noindex,follow"))throw Error("404 must not enter Google results");console.log("PUBLIC LAUNCH: 156 canonical eligible pages, including all 92 owner-approved numeric conversions, 404 excluded");'
+      - name: Compare accepted production-build SEO evidence (advisory)
+        if: always()
+        run: |
+          if [ -f tests/seo-baseline.static.json ] && [ -f qa-seo-drift/seo-static.json ]; then
+            python3 tools/seo_drift.py --baseline tests/seo-baseline.static.json --current qa-seo-drift/seo-static.json --output qa-seo-drift/seo-drift.json || echo '::warning::SEO drift comparison unavailable'
+          else
+            echo 'SEO drift NOT_RUN: no accepted baseline or current evidence'
+          fi
+      - name: Retain private-to-build SEO evidence outside dist
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: convertunits-static-seo-evidence
+          path: qa-seo-drift/
+          retention-days: 14
+          if-no-files-found: ignore
       - name: Confirm local and branch previews never index as duplicate hosts
         env:
           SITE_URL: https://convertunits.cc

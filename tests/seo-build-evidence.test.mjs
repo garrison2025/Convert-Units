@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {seoEvidence} from '../scripts/seo-build-evidence.mjs';
+const origin='https://example.org',build={mode:'production',site:origin,indexablePages:1},rows=[{route:'/',title:'Units',h1:'Units',metaDescription:'Convert',canonical:origin+'/',robots:'index,follow',prospectiveIndexable:'yes',outboundStaticLinks:2}];
+test('existing static inventory yields accepted same-origin evidence',()=>{const r=seoEvidence(build,rows,[origin+'/'],[]);assert.equal(r.summary.error,0);assert.equal(r.pages[0].in_site_links,2);});
+test('preview and missing sitemap not valid baselines',()=>{assert.equal(seoEvidence({...build,mode:'preview'},rows,[],[]),null);const r=seoEvidence(build,rows,[],[]);assert.equal(r.summary.error,1);assert.equal(r.pages[0].sitemap_listed,false);});
