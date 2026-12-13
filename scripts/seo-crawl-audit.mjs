@@ -4,6 +4,7 @@
  * This does not simulate or claim real Googlebot activity/indexation.
  */
 import fs from 'node:fs';
+import {seoEvidence} from './seo-build-evidence.mjs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {escapeCsvCell} from '../src/assets/engine.mjs';
@@ -105,6 +106,8 @@ fs.writeFileSync(path.join(dist,'seo-url-inventory.csv'),[
 ].join('\r\n'));
 
 fs.writeFileSync(path.join(dist,'seo-crawl-audit.json'),JSON.stringify(report,null,2));
+// Only create internal QA evidence on the production rehearsal; never put it in dist.
+if(build.mode==='production'){try{const locations=[...fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);const evidence=seoEvidence(build,inventory,locations,failures);if(evidence){const out=path.join(root,'qa-seo-drift');fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'seo-static.json'),JSON.stringify(evidence,null,2)+'\n');}}catch(e){console.warn('SEO evidence NOT_RUN: '+e.message);}}
 console.log('SEO CRAWL AUDIT:',report.status,'eligible:',report.eligibleForFutureIndex,
  'max depth:',report.maxStaticLinkDepth,'orphans:',prospectiveMissing.length,
  'indexable-to-noindex links:',linkedNoindex.length);
