@@ -1,0 +1,1735 @@
+{
+  "kind": "seo-static",
+  "base_url": "https://convertunits.cc",
+  "summary": {
+    "error": 0
+  },
+  "scope": "Verified projection of actual production build audit; route, canonical, robots, sitemap membership and outbound-link count only. Title/H1/description intentionally omitted; no deployed HTTP or ranking claim.",
+  "provenance": {
+    "run_id": 49078223323,
+    "artifact_id": 16661455659,
+    "artifact_entry": "seo-static.json",
+    "source_sha256": "c2151478ab5ffe446e1315d3a63eaa9c80ebf68a3b9131ce4f045d066192ee39",
+    "source_commit": "6858e7f9b470a43ac4083bf8ab860165f8519f85",
+    "source_url": "https://github.com/garrison2025/Convert-Units/actions/runs/49078223323",
+    "projection": true
+  },
+  "pages": [
+    {
+      "route": "/",
+      "canonical": [
+        "https://convertunits.cc/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 90
+    },
+    {
+      "route": "/about/",
+      "canonical": [
+        "https://convertunits.cc/about/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 17
+    },
+    {
+      "route": "/accessibility/",
+      "canonical": [
+        "https://convertunits.cc/accessibility/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 17
+    },
+    {
+      "route": "/all-converters/",
+      "canonical": [
+        "https://convertunits.cc/all-converters/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 55
+    },
+    {
+      "route": "/batch-converter/",
+      "canonical": [
+        "https://convertunits.cc/batch-converter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/category/acceleration/",
+      "canonical": [
+        "https://convertunits.cc/category/acceleration/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 21
+    },
+    {
+      "route": "/category/area/",
+      "canonical": [
+        "https://convertunits.cc/category/area/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 21
+    },
+    {
+      "route": "/category/density/",
+      "canonical": [
+        "https://convertunits.cc/category/density/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/category/flow/",
+      "canonical": [
+        "https://convertunits.cc/category/flow/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 21
+    },
+    {
+      "route": "/category/force/",
+      "canonical": [
+        "https://convertunits.cc/category/force/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 21
+    },
+    {
+      "route": "/category/fuel/",
+      "canonical": [
+        "https://convertunits.cc/category/fuel/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 21
+    },
+    {
+      "route": "/category/length/",
+      "canonical": [
+        "https://convertunits.cc/category/length/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/category/mass/",
+      "canonical": [
+        "https://convertunits.cc/category/mass/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/category/power/",
+      "canonical": [
+        "https://convertunits.cc/category/power/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 21
+    },
+    {
+      "route": "/category/pressure/",
+      "canonical": [
+        "https://convertunits.cc/category/pressure/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/category/speed/",
+      "canonical": [
+        "https://convertunits.cc/category/speed/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 23
+    },
+    {
+      "route": "/category/storage/",
+      "canonical": [
+        "https://convertunits.cc/category/storage/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/category/temperature/",
+      "canonical": [
+        "https://convertunits.cc/category/temperature/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 23
+    },
+    {
+      "route": "/category/time/",
+      "canonical": [
+        "https://convertunits.cc/category/time/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/category/torque/",
+      "canonical": [
+        "https://convertunits.cc/category/torque/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 23
+    },
+    {
+      "route": "/category/volume/",
+      "canonical": [
+        "https://convertunits.cc/category/volume/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 30
+    },
+    {
+      "route": "/contact/",
+      "canonical": [
+        "https://convertunits.cc/contact/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/convert/bar-to-psi/",
+      "canonical": [
+        "https://convertunits.cc/convert/bar-to-psi/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/celsius-to-fahrenheit/",
+      "canonical": [
+        "https://convertunits.cc/convert/celsius-to-fahrenheit/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/celsius-to-fahrenheit/36.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/celsius-to-fahrenheit/36.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 23
+    },
+    {
+      "route": "/convert/celsius-to-fahrenheit/37.9/",
+      "canonical": [
+        "https://convertunits.cc/convert/celsius-to-fahrenheit/37.9/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 24
+    },
+    {
+      "route": "/convert/cm-to-in/",
+      "canonical": [
+        "https://convertunits.cc/convert/cm-to-in/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/convert/fahrenheit-to-celsius/",
+      "canonical": [
+        "https://convertunits.cc/convert/fahrenheit-to-celsius/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 24
+    },
+    {
+      "route": "/convert/ft-lbf-to-nm/",
+      "canonical": [
+        "https://convertunits.cc/convert/ft-lbf-to-nm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/ft-lbf-to-nm/400/",
+      "canonical": [
+        "https://convertunits.cc/convert/ft-lbf-to-nm/400/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 23
+    },
+    {
+      "route": "/convert/ft-to-m/",
+      "canonical": [
+        "https://convertunits.cc/convert/ft-to-m/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/convert/g-to-oz/",
+      "canonical": [
+        "https://convertunits.cc/convert/g-to-oz/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/gb-to-mb/",
+      "canonical": [
+        "https://convertunits.cc/convert/gb-to-mb/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 24
+    },
+    {
+      "route": "/convert/in-to-cm/",
+      "canonical": [
+        "https://convertunits.cc/convert/in-to-cm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 30
+    },
+    {
+      "route": "/convert/in-to-cm/17.7/",
+      "canonical": [
+        "https://convertunits.cc/convert/in-to-cm/17.7/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/in-to-mm/",
+      "canonical": [
+        "https://convertunits.cc/convert/in-to-mm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-m3-to-g-cm3/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-m3-to-g-cm3/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/convert/kg-to-lbs/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 42
+    },
+    {
+      "route": "/convert/kg-to-lbs/1.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/1.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/2.5/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/2.5/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/240/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/240/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/convert/kg-to-lbs/51.9/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/51.9/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/53.7/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/53.7/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/53/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/53/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/54/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/54/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/56.9/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/56.9/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/56/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/56/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/57/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/57/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/64.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/64.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/80.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/80.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/94.3/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/94.3/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kg-to-lbs/950/",
+      "canonical": [
+        "https://convertunits.cc/convert/kg-to-lbs/950/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kmh-to-mph/",
+      "canonical": [
+        "https://convertunits.cc/convert/kmh-to-mph/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/kmh-to-mph/330/",
+      "canonical": [
+        "https://convertunits.cc/convert/kmh-to-mph/330/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 23
+    },
+    {
+      "route": "/convert/kn-to-lbf/",
+      "canonical": [
+        "https://convertunits.cc/convert/kn-to-lbf/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 24
+    },
+    {
+      "route": "/convert/kpa-to-atm/",
+      "canonical": [
+        "https://convertunits.cc/convert/kpa-to-atm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/kpa-to-atm/50/",
+      "canonical": [
+        "https://convertunits.cc/convert/kpa-to-atm/50/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/kpa-to-psi/",
+      "canonical": [
+        "https://convertunits.cc/convert/kpa-to-psi/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/kpa-to-psi/108/",
+      "canonical": [
+        "https://convertunits.cc/convert/kpa-to-psi/108/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/kw-to-hp/",
+      "canonical": [
+        "https://convertunits.cc/convert/kw-to-hp/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 24
+    },
+    {
+      "route": "/convert/l-min-to-m3-h/",
+      "canonical": [
+        "https://convertunits.cc/convert/l-min-to-m3-h/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/convert/l-to-us-gal/",
+      "canonical": [
+        "https://convertunits.cc/convert/l-to-us-gal/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 84
+    },
+    {
+      "route": "/convert/lbs-to-kg/101/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/101/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/115.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/115.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/117/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/117/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/119.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/119.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/123.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/123.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/124.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/124.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/125.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/125.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/125.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/125.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/126.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/126.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/126/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/126/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/convert/lbs-to-kg/127.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/127.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/127.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/127.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/127.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/127.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/128.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/128.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/128.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/128.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/131.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/131.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/132.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/132.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/132.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/132.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/133.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/133.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/133.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/133.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/135.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/135.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/135.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/135.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/137.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/137.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/138.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/138.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/138.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/138.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/139.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/139.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/140/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/140/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/143.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/143.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/144/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/144/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/148.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/148.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/149/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/149/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/151.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/151.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/151.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/151.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/152/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/152/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/153.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/153.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/154.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/154.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/158.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/158.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/159.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/159.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/160.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/160.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/161.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/161.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/164.4/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/164.4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/166.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/166.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/166.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/166.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/169.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/169.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/171.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/171.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/172.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/172.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/172.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/172.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/174.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/174.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/180/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/180/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/181.2/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/181.2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/182.8/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/182.8/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/191.6/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/191.6/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/194/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/194/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/195/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/195/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/27/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/27/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/lbs-to-kg/45/",
+      "canonical": [
+        "https://convertunits.cc/convert/lbs-to-kg/45/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/m-to-ft/",
+      "canonical": [
+        "https://convertunits.cc/convert/m-to-ft/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 32
+    },
+    {
+      "route": "/convert/m-to-ft/8849/",
+      "canonical": [
+        "https://convertunits.cc/convert/m-to-ft/8849/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/m2-to-ft2/",
+      "canonical": [
+        "https://convertunits.cc/convert/m2-to-ft2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/convert/milliseconds-to-minutes/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 30
+    },
+    {
+      "route": "/convert/milliseconds-to-minutes/180000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-minutes/180000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/milliseconds-to-minutes/300000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-minutes/300000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/milliseconds-to-minutes/36000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-minutes/36000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/milliseconds-to-minutes/3600000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-minutes/3600000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/convert/milliseconds-to-seconds/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-seconds/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 30
+    },
+    {
+      "route": "/convert/milliseconds-to-seconds/3000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-seconds/3000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/milliseconds-to-seconds/30000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-seconds/30000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/milliseconds-to-seconds/50/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-seconds/50/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/milliseconds-to-seconds/60000/",
+      "canonical": [
+        "https://convertunits.cc/convert/milliseconds-to-seconds/60000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 29
+    },
+    {
+      "route": "/convert/minutes-to-hours/",
+      "canonical": [
+        "https://convertunits.cc/convert/minutes-to-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/minutes-to-hours/10000/",
+      "canonical": [
+        "https://convertunits.cc/convert/minutes-to-hours/10000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/minutes-to-hours/6000/",
+      "canonical": [
+        "https://convertunits.cc/convert/minutes-to-hours/6000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/ml-to-us-fl-oz/",
+      "canonical": [
+        "https://convertunits.cc/convert/ml-to-us-fl-oz/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 32
+    },
+    {
+      "route": "/convert/ml-to-us-fl-oz/355/",
+      "canonical": [
+        "https://convertunits.cc/convert/ml-to-us-fl-oz/355/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/mpg-us-to-l-100km/",
+      "canonical": [
+        "https://convertunits.cc/convert/mpg-us-to-l-100km/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/convert/mph-to-kmh/",
+      "canonical": [
+        "https://convertunits.cc/convert/mph-to-kmh/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/ms2-to-fts2/",
+      "canonical": [
+        "https://convertunits.cc/convert/ms2-to-fts2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 22
+    },
+    {
+      "route": "/convert/nm-to-ft-lbf/",
+      "canonical": [
+        "https://convertunits.cc/convert/nm-to-ft-lbf/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/oz-to-g/",
+      "canonical": [
+        "https://convertunits.cc/convert/oz-to-g/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/psi-to-kpa/",
+      "canonical": [
+        "https://convertunits.cc/convert/psi-to-kpa/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/seconds-to-hours/",
+      "canonical": [
+        "https://convertunits.cc/convert/seconds-to-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/seconds-to-hours/14400/",
+      "canonical": [
+        "https://convertunits.cc/convert/seconds-to-hours/14400/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/seconds-to-minutes/",
+      "canonical": [
+        "https://convertunits.cc/convert/seconds-to-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/seconds-to-minutes/14400/",
+      "canonical": [
+        "https://convertunits.cc/convert/seconds-to-minutes/14400/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 26
+    },
+    {
+      "route": "/convert/seconds-to-minutes/6000/",
+      "canonical": [
+        "https://convertunits.cc/convert/seconds-to-minutes/6000/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/us-cup-to-ml/",
+      "canonical": [
+        "https://convertunits.cc/convert/us-cup-to-ml/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/convert/us-fl-oz-to-ml/",
+      "canonical": [
+        "https://convertunits.cc/convert/us-fl-oz-to-ml/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 31
+    },
+    {
+      "route": "/convert/us-gal-to-l/",
+      "canonical": [
+        "https://convertunits.cc/convert/us-gal-to-l/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 28
+    },
+    {
+      "route": "/convert/us-tbsp-to-us-tsp/",
+      "canonical": [
+        "https://convertunits.cc/convert/us-tbsp-to-us-tsp/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 27
+    },
+    {
+      "route": "/methodology/",
+      "canonical": [
+        "https://convertunits.cc/methodology/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 36
+    },
+    {
+      "route": "/privacy/",
+      "canonical": [
+        "https://convertunits.cc/privacy/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 17
+    },
+    {
+      "route": "/terms/",
+      "canonical": [
+        "https://convertunits.cc/terms/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/universal-converter/",
+      "canonical": [
+        "https://convertunits.cc/universal-converter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true,
+      "in_site_links": 33
+    }
+  ]
+}
